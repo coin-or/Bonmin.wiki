@@ -1,5 +1,4 @@
-
- Bonmin (*B*asic *O*pen-source *N*onlinear *M*ixed *IN*teger programming) is an experimental open-source C++ code for solving general MINLP (Mixed Integer NonLinear Programming) problems of the form:
+Bonmin (*B*asic *O*pen-source *N*onlinear *M*ixed *IN*teger programming) is an experimental open-source C++ code for solving general MINLP (Mixed Integer NonLinear Programming) problems of the form:
 ```
    min     f(x)
 
@@ -15,20 +14,19 @@ where ` f(x): R^n --> R`,
 Bonmin features several algorithms 
  * B-BB is a NLP-based branch-and-bound algorithm,
  * B-OA is an outer-approximation decomposition algorithm,
- * B-QG is an implementation of  Quesada and Grossmann's branch-and-cut algorithm,
+ * B-QG is an implementation of Quesada and Grossmann's branch-and-cut algorithm,
  * B-Hyb is a hybrid outer-approximation based branch-and-cut algorithm.
 
 The algorithms in Bonmin are exact when the functions  `f` and `g` are convex; in the case where `f` or `g` or both are non-convex they are heuristics.
 
-For global optima of non-convex MINLPs, a Reformulation-Linearization based Branch-and-bound project is available in COIN-OR: [Couenne](https://projects.coin-or.org/Couenne) 
+For global optima of non-convex MINLPs, a Reformulation-Linearization based Branch-and-bound project is available in COIN-OR: [Couenne](https://github.com/coin-or/Couenne) 
 
-Bonmin is distributed under the Eclipse Public
-License ([EPL](https://opensource.org/licenses/EPL-1.0)) on [COIN-OR](http://www.coin-or.org). The EPL is a license approved by the [OSI](http://www.opensource.org/) (Open Source
+Bonmin is distributed under the Eclipse Public License ([EPL](https://opensource.org/licenses/EPL-1.0)) on [COIN-OR](http://www.coin-or.org). The EPL is a license approved by the [OSI](http://www.opensource.org/) (Open Source
 Initiative), thus Bonmin is OSI Certified Open Source Software.
 
-You can *use Bonmin* through the [NEOS web interface](http://neos.mcs.anl.gov/neos/solvers/minco:Bonmin/AMPL.html) and through the [JuMP](https://github.com/JuliaOpt/JuMP.jl) modeling language.
-
-Bonmin is also available in the [AMPL](http://www.ampl.com) and [GAMS](http://www.gams.com/) modeling systems. Without buying a license, these systems work as a demo with limited capabilities. AMPL/Bonmin binaries are [available for download](http://ampl.com/products/solvers/open-source/#bonmin).
+You can *use Bonmin* through the [NEOS web interface](https://neos-server.org/neos/solvers/minco:Bonmin/AMPL.html).
+Bonmin is also available in the [AMPL](http://www.ampl.com) and [GAMS](http://www.gams.com/) modeling systems and for the [JuMP](https://github.com/JuliaOpt/JuMP.jl) modeling language.
+AMPL/Bonmin binaries are [available for download](http://ampl.com/products/solvers/open-source/#bonmin).
 
 There is also an interface to MATLAB [OPTI Toolbox](http://www.i2c2.aut.ac.nz/Wiki/OPTI/) under development by 
 Jonathan Currie.
@@ -85,10 +83,7 @@ We, also, warmly thank [Jeff Linderoth](http://www.lehigh.edu/~jtl3/) and [Hans 
  * [AMPL](http://ampl.com/products/solvers/open-source/#bonmin) provides binaries for many major platforms
  * [NEOS](http://www-neos.mcs.anl.gov/) provides a web-interface to Bonmin and various other solvers.
  * [Matlab Interface + Windows x86 & x64 Interface Binaries (OPTI Toolbox)](http://www.i2c2.aut.ac.nz/Wiki/OPTI/)
- * [http://plato.asu.edu/ftp/miqp.html] Hans Mittelmann provides some independent benchmark comparing Bonmin to other MINLP solvers on problems with only quadratic constraints or objective.
- * [http://www.coin-or.org/GAMSlinks/benchmarks/index.html] Stefan Vigerske provides some benchmark of various MINLP solver available in GAMS including Bonmin.
-
-
+ * Hans Mittelmann provides some independent benchmark comparing Bonmin to other MINLP solvers on problems with only quadratic constraints or objective: http://plato.asu.edu/ftp/convex.html
 
 ## Improve this page, report a bug, contribute to Bonmin
 As an open-source code, contributions to Bonmin are welcome. To submit a contribution to Bonmin please follow the [COIN-OR guidelines](http://www.coin-or.org/contributions.html).
@@ -96,9 +91,3 @@ As an open-source code, contributions to Bonmin are welcome. To submit a contrib
 The preferred way to report a bug is to use the ticket system. To report a bug using this system:
  1. [Register and login](http://www.coin-or.org/usingTrac.html),
  1. [Report a bug](http://projects.coin-or.org/Bonmin/newticket).
-
-As all Wiki pages, this page is editable, this means that you can
-modify the contents of this page simply by using your
-web-browser. First [register and login](http://www.coin-or.org/usingTrac.html) then simply click on the "Edit this page" link at the bottom
-of the page. WikiFormatting will give you a detailed description of
-available Wiki formatting commands.
